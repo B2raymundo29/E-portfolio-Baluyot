@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Certificate image placeholder">
+  <rect width="800" height="450" fill="#F0F6FF"/>
+  <rect x="20" y="20" width="760" height="410" rx="16" fill="#FFFFFF" stroke="#1E4FFF" stroke-width="3" stroke-dasharray="10 8"/>
+  <circle cx="400" cy="180" r="56" fill="#0A1F44"/>
+  <path d="M378 180 l16 16 l28 -32" fill="none" stroke="#7DB9FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#0A1F44">Certificate Image Placeholder</text>
+  <text x="400" y="335" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#56627A">Replace with your certificate scan</text>
+</svg>
